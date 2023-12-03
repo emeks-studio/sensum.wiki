@@ -9,6 +9,6 @@
 
 * Apr 2021: `Android` App last update
 
-* Jun 2022: First attempt of decentralization
+* Jun 2022: First attempt of decentralization (not completed, just some ideas were explored)
  
 * Nov 2023: `d-sensum` PoC deployed at `Sepolia` (`Ethereum` testnet) in companion of a PWA and a `Telegram` bot.
