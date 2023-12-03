@@ -37,4 +37,6 @@ In order to achieved that, previous implementation required a middleman (a 3rd p
 
 ### High level architecture
 
+![sensum-protocol-architecture drawio](https://github.com/emeks-studio/sensum/assets/7025445/905106b8-f99d-4b0b-bdc2-211654e91052)
+
 
