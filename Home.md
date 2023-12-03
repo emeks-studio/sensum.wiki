@@ -20,6 +20,8 @@ In order to achieved that, previous implementation required a middleman (a 3rd p
 - No censorship.
 - Open source project, open for collaborations.
 
+## Protocol description
+
 ### Protocol Glossary
 
 - Sensation: A text message that is stored in a given smart contract (aka channel).
