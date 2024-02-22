@@ -18,8 +18,9 @@
 
 ## Roadmap (or future plans without date)
 
-* Deploy as L2 dapp in order to fix gas prices issues (scalability)
+* Deploy as L2 dapp in order to fix gas prices issues (scalability). Or maybe handle Faucet requests with more frequency is enough.
 * Improve UX/UI according the (unofficial) standalone .html version and other ideas
+* PoC: Notifications on the PWA via subscribe to contract event
 * Create the messenger node
 * Improve self hosted and standalone versions
-* Midnight PoC: The Teturn Of The Oracle
+* Midnight PoC: The Return Of The Oracle
